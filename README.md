@@ -35,9 +35,12 @@
  <br>
  <br>
  <details>
-<summary>titulo</summary>
+<summary>my bweautiful fam lala APPRECIATE them!</summary>
  
-coso
+Limon, sam, geo, ellie, alex, dylan, natalan.
+(ignore how some werent there)
+<img width="300" height="307" alt="Captura de pantalla 2026-12-05 234445" src="https://github.com/user-attachments/assets/18ecf436-0f6d-4228-8e10-0c5e290fea3e" />
+
 
 </details>
   
