@@ -34,12 +34,11 @@
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
  <br>
  <br>
-details>
-  <summary>Click to expand</summary>
-  
-  Here is the hidden text! You can put **Markdown**, lists, or code blocks inside here.
-</details>
+      </div>details>
+<summary>Click me</summary>
 
+Hidden text
+</details>
  
 
 
