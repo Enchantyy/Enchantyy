@@ -34,17 +34,8 @@
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
  <br>
  <br>
- <details>
-<summary>my bweautiful fam lala APPRECIATE them!</summary>
+ <br>
  
-Limon, sam, geo, ellie, alex, dylan, natalan.
-(ignore how some werent there)
-<br>
-<img width="300" height="250" alt="Captura de pantalla 2026-12-05 234445" src="https://github.com/user-attachments/assets/18ecf436-0f6d-4228-8e10-0c5e290fea3e" />
-
-
-</details>
-  
 
 
 
