@@ -31,7 +31,7 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
      &nbsp;
      &nbsp;
    <td width="200px">
-    <br>
+   &nbsp;
  <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
  <br>
  <br>
