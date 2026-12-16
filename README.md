@@ -11,7 +11,7 @@
  <div align="center">
    <br>
   
-$\color{#F2E0A4}{\text{enchant     /      ozo    /       ash}}$
+$\color{#F2E0A4}{\text{݁ ˖Ი𐑼⋆ enchant     /      ozo    /       ash݁ ˖Ი𐑼⋆}}$
 
 $\color{#CAC5E5}{\text{she         /     they    /        it}}$
 
