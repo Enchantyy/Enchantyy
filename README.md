@@ -32,8 +32,6 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
    &nbsp;
  <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
  <br>
- <br>
-  <br>
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
  <br>
      <br>   
