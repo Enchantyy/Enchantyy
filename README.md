@@ -13,8 +13,6 @@
   
 $\color{#F2E0A4}{\text{enchant     /      ozo    /       ash}}$
 
-<br>
-
 $\color{#CAC5E5}{\text{she         /     they    /        it}}$
 
  <br>
