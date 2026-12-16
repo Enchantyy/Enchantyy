@@ -9,8 +9,7 @@
  <div align="center">
  <br>
  <div align="center">
-<img width="720" height="558" alt="image" src="https://github.com/user-attachments/assets/68b8ddb1-bb67-48ef-b818-8de154c29cbf" />
-
+<img width="720" height="558" alt="WhatsApp Image 2026-12-15 at 23 10 10" src="https://github.com/user-attachments/assets/f4fae27e-813e-4959-a0b3-b610b4fa23b5" />
    <br>
            enchant          / ozo        / ash
             <br>
