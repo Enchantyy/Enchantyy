@@ -14,9 +14,7 @@
    <br>
            enchant     /      ozo    /       ash
          
-            <br>
-    <div align="center">
-     <td width="200px">she</td>           (˶ˆᗜˆ˵)      <td width="200px">they</td>
+    
  <br>
  <br>
       <div align="center">
