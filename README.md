@@ -12,8 +12,8 @@
  <div align="center">
 
    <br>
-           $\color{#F2E0A4}{\text{enchant}}$          / $\color{#F2E0A4}{\text{ozo}}$        / 
-           $\color{#F2E0A4}{\text{ash}}$
+           $\color{#F2E0A4}{\text{enchant}}$           $\color{#F2E0A4}{\text{ozo}}$           $\color{#F2E0A4}{\text{ash}}$
+         
             <br>
     <div align="center">
      <td width="200px">she</td>           (˶ˆᗜˆ˵)      <td width="200px">they</td>
