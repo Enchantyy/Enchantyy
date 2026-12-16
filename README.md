@@ -21,11 +21,8 @@ $\color{#A230A4}{\text{⋆.˚ 3teen . taken (˶ˆᗜˆ˵) . always iwc ⋆.𐙚 
 
 $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
 
-<br>
-<br>
-<br>
-<br>
-      <div align="center">
+ <br>
+ <div align="center">
      <td width="200px">
  <a href="https://daheartgoestoheaven.straw.page"><td width="200px">straw</td></a></td>
   &nbsp;
