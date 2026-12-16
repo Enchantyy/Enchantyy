@@ -9,7 +9,8 @@
  <div align="center">
  <br>
  <div align="center">
- <img width="400" height="300" alt="Screenshot_20261029_234419_ibisPaint_X-removebg-preview" src="https://github.com/user-attachments/assets/4540346b-4c7c-4b15-96b4-61895889ecd9" />
+<img width="720" height="558" alt="image" src="https://github.com/user-attachments/assets/68b8ddb1-bb67-48ef-b818-8de154c29cbf" />
+
    <br>
            enchant          / ozo        / ash
             <br>
