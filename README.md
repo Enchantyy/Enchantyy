@@ -37,7 +37,7 @@
      <br>   
 <img width="600" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
 
-$\color{#F6FFE9}{\text{enchant}}$
+$\color{#F2E0A4}{\text{enchant}}$
 
 
 
