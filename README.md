@@ -1,7 +1,7 @@
 <div align="center">
 <div align="center">
  <br>
- <br>
+   $\color{#F2E0A4}{\text{ash}}$
 <img width="600" height="100" alt="tumblr_9c7b13f6714c950b32dc0e8b61a29fd4_bbcedc71_1280" src="https://github.com/user-attachments/assets/19dc8a72-11b0-40d3-8460-90f532537bd1" />
 <img width="550" height="500" alt="WhatsApp Image 2026-12-15 at 23 10 10" src="https://github.com/user-attachments/assets/da687518-33fb-40b5-a57a-7cd1356d7ef8" />
 
@@ -13,6 +13,7 @@
 
    <br>
            enchant     /      ozo    /       ash
+            <br> 
            she         /     they    /        it
          
     
