@@ -13,7 +13,7 @@
   
 $\color{#F2E0A4}{\text{݁ ˖Ი𐑼⋆  . enchant     /      ozo    /       ash݁ .  ˖Ი𐑼⋆}}$
 
-$\color{#CAC5E5}{\text{she         /     they    /        it}}$
+$\color{#CAC5E5}{\text{ᯓ★  . she         /     they    /        it .  ⋆.˚}}$
 
 <div align="center">
 
