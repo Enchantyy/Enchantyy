@@ -13,6 +13,7 @@
 
    <br>
            enchant     /      ozo    /       ash
+           she         /     they    /        it
          
     
  <br>
