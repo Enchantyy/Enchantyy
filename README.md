@@ -10,7 +10,9 @@
  <br>
  <div align="center">
    <br>
+  
 $\color{#F2E0A4}{\text{enchant     /      ozo    /       ash}}$
+
 <br> 
 she         /     they    /        it
  <br>
