@@ -2,14 +2,15 @@
 <div align="center">
  <br>
  <br>
-<img width="550" height="46" alt="image" src="https://github.com/user-attachments/assets/c7957719-1c84-40e2-bc65-ec7a2828a07e" />
+<img width="1470" height="416" alt="tumblr_0e67634b133e512295857dc25a47d376_1f76d968_2048" src="https://github.com/user-attachments/assets/12c3a499-42aa-4c48-9caf-f4262a70ed7c" />
+<img width="720" height="558" alt="WhatsApp Image 2026-12-15 at 23 10 10" src="https://github.com/user-attachments/assets/da687518-33fb-40b5-a57a-7cd1356d7ef8" />
 
  <br>
  <br>
  <div align="center">
  <br>
  <div align="center">
-<img width="1470" height="416" alt="tumblr_0e67634b133e512295857dc25a47d376_1f76d968_2048" src="https://github.com/user-attachments/assets/12c3a499-42aa-4c48-9caf-f4262a70ed7c" />
+
    <br>
            enchant          / ozo        / ash
             <br>
