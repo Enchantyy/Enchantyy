@@ -12,7 +12,7 @@
  <div align="center">
 
    <br>
-           $\color{#F2E0A4}{\text{enchant}}$           $\color{#F2E0A4}{\text{ozo}}$           $\color{#F2E0A4}{\text{ash}}$
+           enchant     /      ozo    /       ash
          
             <br>
     <div align="center">
