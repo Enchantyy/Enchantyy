@@ -17,7 +17,7 @@ $\color{#CAC5E5}{\text{ᯓ★  . she         /     they    /        it .  ⋆.˚
 
 <div align="center">
 
-$\color{#A230A4}{\text{taken (˶ˆᗜˆ˵)}}$
+$\color{#A230A4}{\text{⋆.˚ 3teen . taken (˶ˆᗜˆ˵) . always iwc ⋆.𐙚 ̊}}$
 
 
 
