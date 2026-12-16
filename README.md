@@ -9,13 +9,10 @@
  <div align="center">
  <br>
  <div align="center">
-
    <br>
 $\color{#F2E0A4}{\text{enchant     /      ozo    /       ash}}$
-            <br> 
-           she         /     they    /        it
-         
-    
+<br> 
+she         /     they    /        it
  <br>
  <br>
       <div align="center">
