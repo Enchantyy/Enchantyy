@@ -35,7 +35,7 @@
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
  <br>
      <br>   
-<img width="600" height="100" alt="tumblr_0e67634b133e512295857dc25a47d376_1f76d968_2048" src="https://github.com/user-attachments/assets/12c3a499-42aa-4c48-9caf-f4262a70ed7c" />
+<img width="735" height="208" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
 
 
 
