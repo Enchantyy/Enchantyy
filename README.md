@@ -11,7 +11,7 @@
  <div align="center">
 
    <br>
-           enchant     /      ozo    /       ash
+           $\color{#F2E0A4}{\text{enchant     /      ozo    /       ash}}$
             <br> 
            she         /     they    /        it
          
