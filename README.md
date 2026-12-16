@@ -17,7 +17,7 @@ $\color{#A230A4}{\text{⋆.˚ 3teen . taken (˶ˆᗜˆ˵) . always iwc ⋆.𐙚 
 
 $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
 
- <br>
+ <br> 
  <div align="center">
   <div align="center">
      <td width="200px">
@@ -26,12 +26,13 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
    &nbsp;
      &nbsp;
      &nbsp;
+   (^人^)
      &nbsp;
      &nbsp;
    <td width="200px">
    &nbsp;
  <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
- <br> (*/ω＼*)
+ <br> 
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
  <br>
      <br>   
