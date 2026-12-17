@@ -72,12 +72,14 @@ $\color{#CAC5E5}{\text{i dont have any dni honestly, just dont be weird or bothe
 <br>
 
 
-$\color{#A230A4}{\text{its not noticeable, but i feel a strong feeling of posessiveness towards anyone liking/being a kinnie of/yumeshipping with a character i like. I dont have anything against you bc of this and dont think about it like that, its just me. just avoid any comments about that stuff guh.}}$
+$\color{#A230A4}{\text{its not noticeable, but i feel a strong feeling of posessiveness towards anyone liking/being a kinnie of/yumeshipping with a character i like.
+I dont have anything against you bc of this and dont think about it like that, its just me. just avoid any comments about that stuff guh.}}$
 
 <br>
 
 
-$\color{#290087}{\text{ֺּׅI have a strong dependency and attachment to my fam, i depend on them emotionally, so i feel really bad whenever something bad happens, please try and dont take me into that kind of stuff, it makes me feel horrible.}}$
+$\color{#290087}{\text{ֺּׅI have a strong dependency and attachment to my fam, i depend on them emotionally, 
+so i feel really bad whenever something bad happens, please try and dont take me into that kind of stuff, it makes me feel horrible.}}$
 
 <br>
 
