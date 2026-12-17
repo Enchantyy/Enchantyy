@@ -23,11 +23,10 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
      <td width="200px">
  <a href="https://daheartgoestoheaven.straw.page"><td width="200px">straw</td></a></td>
   &nbsp;
-   &nbsp;
-
-   &nbsp;
-     &nbsp;
-   &nbsp;
+  &nbsp;
+  &nbsp;
+  &nbsp;
+  &nbsp;
  <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
  <br> 
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
