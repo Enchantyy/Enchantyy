@@ -7,7 +7,7 @@
  <br>
  <div align="center">
   
-###$\color{#F2E0A4}{\text{݁ ˖Ი𐑼⋆  . enchant     /      ozo    /       ash݁ .  ˖Ი𐑼⋆}}$
+### $\color{#F2E0A4}{\text{݁ ˖Ი𐑼⋆  . enchant     /      ozo    /       ash݁ .  ˖Ი𐑼⋆}}$
 
 $\color{#CAC5E5}{\text{ᯓ★  . she         /     they    /        it .  ⋆.˚}}$
 
