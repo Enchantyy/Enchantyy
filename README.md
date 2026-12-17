@@ -83,6 +83,7 @@ $\color{#290087}{\text{ֺּׅI have a strong dependency and attachment to my fam
 <br>
 
 thats kinda it, any questions, ask me pls.
+<br>
 
 <img width="600" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
 
