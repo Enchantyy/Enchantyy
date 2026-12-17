@@ -61,22 +61,28 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
 
  <br>
  <br>
-I mostly only spend time with you if you if we are really close friends, if i dont know you well, i mostly am very reserved and awkward if i dont know you well.
+ 
+$\color{#F2E0A4}{\text{݁I mostly only spend time with you if you if we are really close friends, if i dont know you well, i mostly am very reserved and awkward if i dont know you well.}}$
+
 <br>
 <br>
-i dont have any dni honestly, just dont be weird or bother me or any of my friends.
+
+$\color{#CAC5E5}{\text{i dont have any dni honestly, just dont be weird or bother me or any of my friends.}}$
+
 <br>
 <br>
-its not noticeable, but i feel a strong feeling of posessiveness towards anyone liking/being a kinnie of/yumeshipping with a character i like. I dont have anything against you bc of this and dont think about it like that, its just me. just avoid any comments about that stuff guh.
+
+$\color{#A230A4}{\text{its not noticeable, but i feel a strong feeling of posessiveness towards anyone liking/being a kinnie of/yumeshipping with a character i like. I dont have anything against you bc of this and dont think about it like that, its just me. just avoid any comments about that stuff guh.}}$
+
 <br>
 <br>
-I have a strong dependency and attachment to my fam, i depend on them emotionally, so i feel really bad whenever something bad happens, please try and dont take me into that kind of stuff, it makes me feel horrible.
+
+$\color{#290087}{\text{ֺּׅI have a strong dependency and attachment to my fam, i depend on them emotionally, so i feel really bad whenever something bad happens, please try and dont take me into that kind of stuff, it makes me feel horrible.}}$
+
 <br>
 <br>
+
 thats kinda it, any questions, ask me pls.
-
-</details>
-
 
 <img width="600" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
 
