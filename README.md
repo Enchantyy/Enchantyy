@@ -48,9 +48,8 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
  ,
   <a href="https://github.com/coldifiedmc"><td width="200px">coldi</td></a></td>
  ,
- 
+ <a href="https://github.com/voidpup"><td width="200px"></td>noli</a></td>
   
-
 </details>
 <img width="600" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
 
