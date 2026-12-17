@@ -24,9 +24,11 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
  <a href="https://daheartgoestoheaven.straw.page"><td width="200px">straw</td></a></td>
   &nbsp;
    &nbsp;
-(˶ˆᗜˆ˵) 
+<a href="https://hits.sh/github.com/Enchantyy/"><img alt="Hits" src="https://hits.sh/github.com/Enchantyy.svg?label=swag&color=745782&labelColor=372866"/></a>
+   
    &nbsp;
      &nbsp;
+     <a href="https://hits.sh/github.com/Enchantyy/"><img alt="Hits" src="https://hits.sh/github.com/Enchantyy.svg?label=swag&color=d1cf78&labelColor=513da1"/></a>
    <td width="200px">
    &nbsp;
  <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
@@ -89,6 +91,8 @@ thats kinda it, any questions, ask me pls.
 </details>
  
 <img width="750" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c"/>
+
+
 
 
 
