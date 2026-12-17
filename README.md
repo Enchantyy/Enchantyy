@@ -39,7 +39,7 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
 <summary>le fam</summary>
 
  <a href="https://github.com/TastyReality"><td width="200px">lemon</td></a></td>
- <a href="(https://github.com/LCB67)"><td width="200px">geo</td></a></td>
+ <a href="https://github.com/LCB67"><td width="200px">geo</td></a></td>
 
 </details>
 <img width="600" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c" />
