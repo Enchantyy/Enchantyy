@@ -26,7 +26,7 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
    &nbsp;
      &nbsp;
      &nbsp;
-   (^人^)
+(^人^)
      &nbsp;
      &nbsp;
    <td width="200px">
