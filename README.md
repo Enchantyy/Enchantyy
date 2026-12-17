@@ -25,7 +25,6 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
   &nbsp;
    &nbsp;
      &nbsp;
-     &nbsp;
 (^人^)
      &nbsp;
      &nbsp;
