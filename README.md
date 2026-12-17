@@ -23,12 +23,9 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
      <td width="200px">
  <a href="https://daheartgoestoheaven.straw.page"><td width="200px">straw</td></a></td>
   &nbsp;
-(˶ᵔ ᵕ ᵔ˶)<img width="20" height="20" alt="IMG_3898" src="https://github.com/user-attachments/assets/6967bc81-201f-4885-b631-b0762712d71a" />
-<img width="20" height="20" alt="IMG_3898" src="https://github.com/user-attachments/assets/c143e5b6-de40-4fbf-95bb-cbb633eb0aee" />
-<img width="20" height="20" alt="IMG_3898" src="https://github.com/user-attachments/assets/d65404d3-7fc5-4079-a326-1364a0a2d141" />
-
+(˶ᵔ ᵕ ᵔ˶)
   &nbsp;
-   <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td>
+   <a href="https://enchant.atabook.org/"><td width="200px">ata</td></a></td> <img width="20" height="20" alt="tumblr_9bf64d8bb44c7f04927eeffcb5369fc7_0569421f_75" src="https://github.com/user-attachments/assets/2cd520a1-5bfa-4417-a423-d4eaacee99a4" />
  
  <br> 
 🎀 <a href="https://decomytree.io/es/t/N5FL4z?invite=N5FL4z"><td width="200px">deco my tree here</td></a></td> 🎄 
