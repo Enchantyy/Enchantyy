@@ -24,9 +24,7 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
  <a href="https://daheartgoestoheaven.straw.page"><td width="200px">straw</td></a></td>
   &nbsp;
    &nbsp;
-   
-   $\color{#CAC5E5}{\text{(^人^)}}$
-   
+(˶ˆᗜˆ˵) 
    &nbsp;
      &nbsp;
    <td width="200px">
