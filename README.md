@@ -84,8 +84,22 @@ thats kinda it, any questions, ask me pls.
 <br>
 
 </details>
+
+<details>
+<summary>nominations hehe</summary>
+ <br>
+me and my wife as <a href="https://github.com/pt-ship-nominations"><td width="200px">minoharu!!</td></a></td>
+<br>
+ me in the <a href="https://github.com/PT-OF-CHRISTMAS"><td width="200px">most jolly ponies</td></a></td> list
+ <br>
+<a href="https://github.com/appreciation-pt"><td width="200px">appreciation</td></a></td> for our fam hehe, ty Noli! :3
+ one left to put im lazy
+</details>
  
 <img width="750" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c"/>
+
+
+
 
 
 
