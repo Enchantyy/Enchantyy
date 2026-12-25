@@ -43,8 +43,6 @@ $\color{#290087}{\text{ֺּׅ𓏽⑅ ozolog1 n ashswagg kin ˚. ᵎᵎ}}$
  ,
   <a href="https://github.com/sa9arata"><td width="200px">dylan</td></a></td>
  ,
-  <a href="https://github.com/coldifiedmc"><td width="200px">coldi</td></a></td>
- ,
  <a href="https://github.com/voidpup"><td width="200px"></td>noli</a></td>
  ,
   <a href="https://github.com/0SEVN7"><td width="200px"></td>seven</a></td>
