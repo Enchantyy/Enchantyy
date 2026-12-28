@@ -98,6 +98,8 @@ me and my wife as <a href="https://github.com/pt-ship-nominations"><td width="20
 <summary>thin ice and/or dni ,</summary>
  
 thin ice: starters fandom, anything about religion, proship, darkship, etc. yumes of my fictionkins or doubles of my fictionkins, fandoms in a controversy, 
+<br>
+<br>
 dni: basic dni stuff, weird people in general. ex-friends who are looking for a fight, overly serious people, sexual jokes about characters i kin, or about my friends. there´s more, but ask if you want.
 
 </details>
