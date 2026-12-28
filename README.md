@@ -93,6 +93,14 @@ me and my wife as <a href="https://github.com/pt-ship-nominations"><td width="20
 <a href="https://github.com/appreciation-pt"><td width="200px">appreciation</td></a></td> for our fam hehe, ty Noli! :3
  one left to put im lazy
 </details>
+
+<details>
+<summary>thin ice and/or dni ,</summary>
+ 
+thin ice: starters fandom, anything about religion, proship, darkship, etc. yumes of my fictionkins or doubles of my fictionkins, fandoms in a controversy, 
+dni: basic dni stuff, weird people in general. ex-friends who are looking for a fight, overly serious people, sexual jokes about characters i kin, or about my friends. there´s more, but ask if you want.
+
+</details>
  
 <img width="750" height="100" alt="tumblr_2b34949c1ac29d91779d3e8a0cfa35f5_42804eff_1280 (1)" src="https://github.com/user-attachments/assets/f325ded3-b364-46e1-b27d-b55f3ff1484c"/>
 
